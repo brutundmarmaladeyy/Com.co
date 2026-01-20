@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">COM.cO</string>
+    <string name="title_activity_main">COM.cO</string>
+    <string name="package_name">com.co.app</string>
+    <string name="custom_url_scheme">com.co.app</string>
+</resources>
